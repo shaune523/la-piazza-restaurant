@@ -77,3 +77,113 @@ iframe { display: block; width: 100%; max-width: 700px; border: 0; border-radius
   .site-nav, .site-nav.is-open { grid-column: 2; grid-row: 1 / 3; margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* Final project: header and responsive layout */
+
+.site-header h1,
+.site-header > p {
+  max-width: 100%;
+}
+
+/* Homepage hero section */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--secondary);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-content h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero > img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  margin: 0;
+}
+
+/* Featured dishes */
+
+main section.featured-dishes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.featured-dishes > h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.featured-dishes article {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+}
+
+.featured-dishes article img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* Restaurant location section */
+
+.visit-us {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+/* Mobile layout */
+
+@media (max-width: 767px) {
+  .site-header h1,
+  .site-header > p {
+    padding-right: 60px;
+  }
+
+  main {
+    margin: 1.5rem auto;
+  }
+
+  .hero > img {
+    height: 240px;
+  }
+
+  .hero .button,
+  .hero .button-secondary {
+    display: flex;
+    width: 100%;
+    margin: 0.75rem 0;
+  }
+}
+
+/* Tablet layout */
+
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main section.featured-dishes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Desktop layout */
+
+@media (min-width: 1025px) {
+  main section.featured-dishes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
