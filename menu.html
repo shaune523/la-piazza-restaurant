@@ -1,42 +1,70 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menu | La Piazza Ristorante Italiano</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-  <header>
+  <!-- Header and navigation -->
+  <header class="site-header">
     <h1>La Piazza Ristorante Italiano</h1>
     <p>Italian Dining in Tulare, California</p>
 
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
-      <a href="menu.html">Menu</a>
+      <a href="menu.html" aria-current="page">Menu</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
 
   <main>
-    <h2>Our Menu</h2>
-    <img src="images/Bruscheta.jpg"
-     alt="Italian bruschetta with tomatoes and basil"
-     width="300">
+    <!-- Menu introduction -->
+    <section class="featured-dishes">
+      <h2>Our Menu</h2>
+      <p>
+        Enjoy a variety of Italian dishes,
+        from appetizers to pasta and seafood.
+      </p>
 
-<img src="images/Caprese.jpg"
-     alt="Caprese salad with mozzarella and tomatoes"
-     width="300">
+      <article>
+        <img src="images/fettuccine.jpg"
+             alt="Fettuccine Alfredo pasta"
+             width="300">
+        <h3>Classic Italian Pasta</h3>
+      </article>
 
-<img src="images/Shrimpling.jpg"
-     alt="Shrimp linguine pasta"
-     width="300">
-    <p>
-      Enjoy a variety of Italian dishes,
-      from appetizers to pasta and seafood.
-    </p>
+      <article>
+        <img src="images/Caprese.jpg"
+             alt="Caprese salad with mozzarella and tomatoes"
+             width="300">
+        <h3>Fresh Appetizers</h3>
+      </article>
 
+      <article>
+        <img src="images/Shrimpling.jpg"
+             alt="Shrimp linguine pasta"
+             width="300">
+        <h3>Delicious Seafood</h3>
+      </article>
+    </section>
+
+    <!-- Appetizers -->
     <section>
       <h2>Appetizers</h2>
 
@@ -54,11 +82,11 @@
           Fresh mozzarella, tomatoes,
           basil, and olive oil.
         </p>
-        <p>Vegetarian</p>
+        <p><strong>Vegetarian</strong></p>
       </article>
 
       <article>
-        <h3>Sauteed Mushrooms - $14.00</h3>
+        <h3>Sautéed Mushrooms - $14.00</h3>
         <p>
           Mushrooms cooked with white wine,
           rosemary, and garlic.
@@ -74,11 +102,12 @@
       </article>
     </section>
 
+    <!-- Pasta dishes -->
     <section>
       <h2>Pasta</h2>
 
       <article>
-        <h3>Fettuccini Alfredo - $23.00</h3>
+        <h3>Fettuccine Alfredo - $23.00</h3>
         <p>
           Fettuccine pasta tossed in
           cream and Parmesan sauce.
@@ -118,6 +147,7 @@
       </article>
     </section>
 
+    <!-- Seafood dishes -->
     <section>
       <h2>Seafood</h2>
 
@@ -138,7 +168,7 @@
       </article>
 
       <article>
-        <h3>Spaghetti Frutti Di Mare - $39.00</h3>
+        <h3>Spaghetti Frutti di Mare - $39.00</h3>
         <p>
           Italian pasta dish featuring
           a variety of seafood.
@@ -146,6 +176,7 @@
       </article>
     </section>
 
+    <!-- Drinks -->
     <section>
       <h2>Drinks</h2>
 
@@ -165,16 +196,23 @@
       </article>
     </section>
 
-    <section>
+    <!-- Online ordering -->
+    <section class="visit-us">
       <h2>Order Online</h2>
       <p>
         Ready to eat? Order your favorite
         dishes for pickup.
       </p>
 
-      <a href="https://order.toasttab.com/online/la-piazza"
-         target="_blank" rel="noopener noreferrer">
+      <a class="button"
+         href="https://order.toasttab.com/online/la-piazza"
+         target="_blank"
+         rel="noopener noreferrer">
         Order Now
+      </a>
+
+      <a class="button-secondary" href="contact.html">
+        Contact Us
       </a>
     </section>
 
@@ -184,7 +222,8 @@
     </p>
   </main>
 
-  <footer>
+  <!-- Footer -->
+  <footer class="site-footer">
     <p>La Piazza Restaurant Website</p>
     <p>GD107 Final Project - Shaun Eggleston</p>
   </footer>
