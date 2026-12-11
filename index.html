@@ -4,20 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | La Piazza Ristorante Italiano</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Piazza Ristorante Italiano</title>
-    <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+
 <body>
-  <script src="script.js" defer></script>
-  <header>
+  <!-- Header and navigation -->
+  <header class="site-header">
     <h1>La Piazza Ristorante Italiano</h1>
     <p>Italian Dining in Tulare, California</p>
 
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About</a>
       <a href="menu.html">Menu</a>
       <a href="contact.html">Contact</a>
@@ -25,40 +33,40 @@
   </header>
 
   <main>
-    <section>
-      <h2>Welcome to La Piazza</h2>
-      <p>
-        Welcome to La Piazza, an Italian restaurant
-        in Tulare, California. Enjoy pasta, seafood,
-        and other Italian dishes in a warm and
-        welcoming atmosphere.
-      </p>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Welcome to La Piazza</h2>
+        <p>
+          Enjoy delicious Italian pasta, seafood,
+          and classic dishes in a warm and welcoming
+          atmosphere right here in Tulare, California.
+        </p>
 
-      <p>
-        <a href="https://www.lapiazzarest.com">
+        <a class="button"
+           href="https://www.lapiazzarest.com">
           Order Now
         </a>
-      </p>
 
-      <p>
-        <a href="menu.html">View Our Menu</a>
-      </p>
+        <a class="button-secondary" href="menu.html">
+          View Our Menu
+        </a>
+      </div>
+
+      <img src="images/restaurant.jpg"
+           alt="Warm and welcoming Italian restaurant dining room"
+           width="600">
     </section>
 
-    <section>
+    <!-- Featured dishes -->
+    <section class="featured-dishes">
       <h2>Featured Dishes</h2>
-<img src="images/restaurant.jpg"
-     alt="Welcoming Italian restaurant dining room"
-     width="400">
 
-<img src="images/fettuccine.jpg"
-     alt="Fettuccine pasta with creamy Alfredo sauce"
-     width="300">
-
-<img src="images/spaghetti.jpg"
-     alt="Spaghetti topped with meatballs and tomato sauce"
-     width="300">
       <article>
+        <img src="images/fettuccine.jpg"
+             alt="Fettuccine pasta with creamy Alfredo sauce"
+             width="300"
+             loading="lazy">
         <h3>Fettuccine Alfredo</h3>
         <p>
           Fettuccine pasta served with a creamy
@@ -67,6 +75,10 @@
       </article>
 
       <article>
+        <img src="images/spaghetti.jpg"
+             alt="Spaghetti topped with meatballs and tomato sauce"
+             width="300"
+             loading="lazy">
         <h3>Spaghetti and Meatballs</h3>
         <p>
           Spaghetti topped with tomato sauce
@@ -75,6 +87,10 @@
       </article>
 
       <article>
+        <img src="images/Shrimpling.jpg"
+             alt="Shrimp linguine pasta"
+             width="300"
+             loading="lazy">
         <h3>Shrimp Linguine</h3>
         <p>
           Linguine pasta served with shrimp
@@ -83,19 +99,23 @@
       </article>
     </section>
 
-    <section>
-      <h2>Visit Us</h2>
-      <p>La Piazza Ristorante Italiano</p>
-      <p>Tulare, California</p>
+    <!-- Location section -->
+    <section class="visit-us">
+      <h2>Come Visit Us</h2>
       <p>
-        <a href="contact.html">
-          View Our Location and Hours
-        </a>
+        Enjoy a meal with family and friends
+        at La Piazza Ristorante Italiano in
+        Tulare, California.
       </p>
+
+      <a class="button" href="contact.html">
+        View Our Location and Hours
+      </a>
     </section>
   </main>
 
-  <footer>
+  <!-- Footer -->
+  <footer class="site-footer">
     <p>La Piazza Restaurant Website</p>
     <p>GD107 Final Project - Shaun Eggleston</p>
   </footer>
